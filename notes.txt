@@ -1,2 +1,3 @@
 Hello Git!
 This is my first tracked file.
+Now I am learning commits, branches, GitHub, and GitLab.
